@@ -1,0 +1,110 @@
+2026-05-23 14:47:50 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 14:47:50 [INFO] Found 15 encrypted files.
+2026-05-23 14:47:50 [INFO]   Recovered [1]: budget_2024.txt
+2026-05-23 14:47:50 [INFO]   Recovered [2]: draft_email.txt
+2026-05-23 14:47:50 [INFO]   Recovered [3]: employee_list.txt
+2026-05-23 14:47:50 [INFO]   Recovered [4]: meeting_notes.txt
+2026-05-23 14:47:50 [INFO]   Recovered [5]: notes.txt
+2026-05-23 14:47:50 [INFO]   Recovered [6]: readme.txt
+2026-05-23 14:47:50 [INFO]   Recovered [7]: todo.txt
+2026-05-23 14:47:50 [INFO]   Recovered [8]: data\config.json
+2026-05-23 14:47:50 [INFO]   Recovered [9]: data\users.csv
+2026-05-23 14:47:50 [INFO]   Recovered [10]: docs\project_plan.txt
+2026-05-23 14:47:50 [INFO]   Recovered [11]: docs\requirements.txt
+2026-05-23 14:47:50 [INFO]   Recovered [12]: images\gallery_index.txt
+2026-05-23 14:47:50 [INFO]   Recovered [13]: images\photo_meta.txt
+2026-05-23 14:47:50 [INFO]   Recovered [14]: reports\quarterly.csv
+2026-05-23 14:47:50 [INFO]   Recovered [15]: reports\summary.csv
+2026-05-23 15:17:43 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:17:43 [INFO] Found 0 encrypted files.
+2026-05-23 15:17:43 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 15:19:23 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:19:23 [INFO] Found 15 encrypted files.
+2026-05-23 15:19:23 [INFO]   Recovered [1]: budget_2024.txt
+2026-05-23 15:19:23 [INFO]   Recovered [2]: draft_email.txt
+2026-05-23 15:19:23 [INFO]   Recovered [3]: employee_list.txt
+2026-05-23 15:19:23 [INFO]   Recovered [4]: meeting_notes.txt
+2026-05-23 15:19:23 [INFO]   Recovered [5]: notes.txt
+2026-05-23 15:19:23 [INFO]   Recovered [6]: readme.txt
+2026-05-23 15:19:23 [INFO]   Recovered [7]: todo.txt
+2026-05-23 15:19:23 [INFO]   Recovered [8]: data\config.json
+2026-05-23 15:19:23 [INFO]   Recovered [9]: data\users.csv
+2026-05-23 15:19:23 [INFO]   Recovered [10]: docs\project_plan.txt
+2026-05-23 15:19:23 [INFO]   Recovered [11]: docs\requirements.txt
+2026-05-23 15:19:23 [INFO]   Recovered [12]: images\gallery_index.txt
+2026-05-23 15:19:23 [INFO]   Recovered [13]: images\photo_meta.txt
+2026-05-23 15:19:23 [INFO]   Recovered [14]: reports\quarterly.csv
+2026-05-23 15:19:23 [INFO]   Recovered [15]: reports\summary.csv
+2026-05-23 15:21:51 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:21:51 [INFO] Found 15 encrypted files.
+2026-05-23 15:21:51 [INFO]   Recovered [1]: budget_2024.txt
+2026-05-23 15:21:51 [INFO]   Recovered [2]: draft_email.txt
+2026-05-23 15:21:51 [INFO]   Recovered [3]: employee_list.txt
+2026-05-23 15:21:51 [INFO]   Recovered [4]: meeting_notes.txt
+2026-05-23 15:21:51 [INFO]   Recovered [5]: notes.txt
+2026-05-23 15:21:51 [INFO]   Recovered [6]: readme.txt
+2026-05-23 15:21:51 [INFO]   Recovered [7]: todo.txt
+2026-05-23 15:21:51 [INFO]   Recovered [8]: data\config.json
+2026-05-23 15:21:51 [INFO]   Recovered [9]: data\users.csv
+2026-05-23 15:21:51 [INFO]   Recovered [10]: docs\project_plan.txt
+2026-05-23 15:21:51 [INFO]   Recovered [11]: docs\requirements.txt
+2026-05-23 15:21:51 [INFO]   Recovered [12]: images\gallery_index.txt
+2026-05-23 15:21:51 [INFO]   Recovered [13]: images\photo_meta.txt
+2026-05-23 15:21:51 [INFO]   Recovered [14]: reports\quarterly.csv
+2026-05-23 15:21:51 [INFO]   Recovered [15]: reports\summary.csv
+2026-05-23 15:23:03 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:23:03 [INFO] Found 0 encrypted files.
+2026-05-23 15:23:03 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 15:23:55 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:23:55 [INFO] Found 0 encrypted files.
+2026-05-23 15:23:55 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 15:24:44 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:24:44 [INFO] Found 0 encrypted files.
+2026-05-23 15:24:44 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 15:28:59 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 15:28:59 [INFO] Found 15 encrypted files.
+2026-05-23 15:28:59 [INFO]   Recovered [1]: budget_2024.txt
+2026-05-23 15:28:59 [INFO]   Recovered [2]: draft_email.txt
+2026-05-23 15:28:59 [INFO]   Recovered [3]: employee_list.txt
+2026-05-23 15:28:59 [INFO]   Recovered [4]: meeting_notes.txt
+2026-05-23 15:28:59 [INFO]   Recovered [5]: notes.txt
+2026-05-23 15:28:59 [INFO]   Recovered [6]: readme.txt
+2026-05-23 15:28:59 [INFO]   Recovered [7]: todo.txt
+2026-05-23 15:28:59 [INFO]   Recovered [8]: data\config.json
+2026-05-23 15:28:59 [INFO]   Recovered [9]: data\users.csv
+2026-05-23 15:28:59 [INFO]   Recovered [10]: docs\project_plan.txt
+2026-05-23 15:28:59 [INFO]   Recovered [11]: docs\requirements.txt
+2026-05-23 15:28:59 [INFO]   Recovered [12]: images\gallery_index.txt
+2026-05-23 15:28:59 [INFO]   Recovered [13]: images\photo_meta.txt
+2026-05-23 15:28:59 [INFO]   Recovered [14]: reports\quarterly.csv
+2026-05-23 15:28:59 [INFO]   Recovered [15]: reports\summary.csv
+2026-05-23 16:09:20 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 16:09:20 [INFO] Found 0 encrypted files.
+2026-05-23 16:09:20 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 16:23:03 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 16:23:03 [INFO] Found 0 encrypted files.
+2026-05-23 16:23:03 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 17:30:32 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 17:30:32 [INFO] Found 0 encrypted files.
+2026-05-23 17:30:32 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 17:33:40 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 17:33:40 [INFO] Found 0 encrypted files.
+2026-05-23 17:33:40 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 17:35:23 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 17:35:23 [INFO] Found 0 encrypted files.
+2026-05-23 17:35:23 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 17:35:44 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 17:35:44 [INFO] Found 0 encrypted files.
+2026-05-23 17:35:44 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 17:36:26 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 17:36:26 [INFO] Found 0 encrypted files.
+2026-05-23 17:36:26 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 18:02:44 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 18:02:44 [INFO] Found 0 encrypted files.
+2026-05-23 18:02:44 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 18:04:19 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 18:04:19 [INFO] Found 0 encrypted files.
+2026-05-23 18:04:19 [WARNING] No .locked files found — nothing to recover.
+2026-05-23 18:06:47 [INFO] Recovery key loaded from C:\Users\ADMIN\RansomwareHackathon\config\secret.key
+2026-05-23 18:06:47 [INFO] Found 0 encrypted files.
+2026-05-23 18:06:47 [WARNING] No .locked files found — nothing to recover.

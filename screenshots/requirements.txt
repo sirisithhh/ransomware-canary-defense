@@ -1,0 +1,20 @@
+# ============================================================
+# requirements.txt — Ransomware Behaviour Simulator
+# Educational Use Only | FoSC 23CSE313 Hackathon
+# ============================================================
+
+# AES encryption / decryption (Fernet = AES-128-CBC + HMAC)
+cryptography>=41.0.0
+
+# Cross-platform file system event monitoring
+# Uses ReadDirectoryChangesW on Windows, inotify on Linux
+watchdog>=3.0.0
+
+# Process management — find PID, kill process, inspect open files
+psutil>=5.9.0
+
+# Cross-platform terminal colours (makes alerts visually striking)
+colorama>=0.4.6
+
+# Rich terminal output (tables, progress bars, panels)
+rich>=13.0.0

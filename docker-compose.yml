@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  ransim:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: ransim_container
+    stdin_open: true
+    tty: true
