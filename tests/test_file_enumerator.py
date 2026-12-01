@@ -6,7 +6,7 @@ from simulator.file_enumerator import FileEnumerator
 
 
 def names(paths):
-    return {os.path.relpath(p).replace("\\", "/").split("/")[-1] for p in paths}
+    return {os.path.basename(p) for p in paths}
 
 
 def test_finds_files_recursively(sandbox):
