@@ -2,7 +2,8 @@
 ========================================================
 run_demo.py  —  AUTOMATED DEMO RUNNER
 ========================================================
-Person 5 Responsibility: Demo script
+HOW TO RUN (from the project root):
+  python run_demo.py
 
 Runs the COMPLETE end-to-end demo in a SINGLE terminal:
   Phase 0: Setup  — generate sample files + canary files
@@ -11,7 +12,7 @@ Runs the COMPLETE end-to-end demo in a SINGLE terminal:
   Phase 3: Detect — monitor detects canary, kills simulator
   Phase 4: Recover — decrypt all .locked files
 
-Perfect for 5-minute hackathon demo presentation.
+Perfect for a quick live demonstration.
 The detector and simulator run concurrently via threads.
 
 SAFETY: Because both share the same process, the detector
@@ -39,7 +40,7 @@ logging.basicConfig(
     format=LOG_FORMAT,
     datefmt=LOG_DATE_FORMAT,
     handlers=[
-        logging.FileHandler(os.path.join(LOG_DIR, "demo.log")),
+        logging.FileHandler(os.path.join(LOG_DIR, "demo.log"), encoding="utf-8"),
         logging.StreamHandler(sys.stdout),
     ],
 )
@@ -55,16 +56,16 @@ def phase_banner(num: int, title: str) -> None:
 
 def run_demo() -> None:
     print(BANNER)
-    print("  Automated Demo — Hackathon Problem #24\n")
-    print("  This demo runs in 4 phases automatically.\n")
+    print("  Automated end-to-end demo\n")
+    print("  Setup -> Defend -> Attack -> Detect -> Recover, all automatic.\n")
 
     # ─────────────────────────────────────────────────────
     # PHASE 0 — Setup
     # ─────────────────────────────────────────────────────
     phase_banner(0, "Setup — Generate Files")
 
-    from generate_samples import main as gen_samples
-    gen_samples()
+    from utils.generate_samples import generate_samples
+    generate_samples()
 
     # ─────────────────────────────────────────────────────
     # PHASE 1 — Place Canary Files
@@ -117,7 +118,7 @@ def run_demo() -> None:
         from simulator.encryptor       import AESEncryptor
 
         enumerator = FileEnumerator()
-        targets    = enumerator.enumerate_targets()
+        targets    = enumerator.enumerate_target_files()
         encryptor  = AESEncryptor()
         result     = encryptor.encrypt_batch(targets, stop_event=stop_event)
         sim_stats.update(result)

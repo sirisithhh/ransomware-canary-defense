@@ -1,7 +1,7 @@
 """
 =============================================================
   EDUCATIONAL USE ONLY — NOT FOR MALICIOUS USE
-  FoSC 23CSE313 Hackathon — Problem #24
+  Ransomware Canary Defense
 =============================================================
 """
 
@@ -108,10 +108,10 @@ RESET = "\033[0m"
 BANNER = f"""
 {RED}
 ========================================================
-        RANSOMWARE BEHAVIOUR SIMULATOR
+        RANSOMWARE CANARY DEFENSE
 ========================================================
  Educational Use Only
- FoSC 23CSE313 Hackathon — Problem #24
+ Behaviour simulator + canary-file detector
 ========================================================
 {RESET}
 """

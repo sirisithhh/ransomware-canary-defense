@@ -1,2 +1,0 @@
-Attendees: Alice, Bob, Carol
-Agenda: Sprint Review

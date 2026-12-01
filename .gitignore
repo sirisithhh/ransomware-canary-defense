@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Generated at runtime — recreate with utils/generate_samples.py and the detector
+sandbox_test/
+canary_files/
+logs/
+
+# Encryption key is generated on first run; never commit it
+config/secret.key
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

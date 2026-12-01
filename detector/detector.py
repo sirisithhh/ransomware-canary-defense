@@ -41,7 +41,7 @@ logging.basicConfig(
     format=LOG_FORMAT,
     datefmt=LOG_DATE_FORMAT,
     handlers=[
-        logging.FileHandler(ACTIVITY_LOG),
+        logging.FileHandler(ACTIVITY_LOG, encoding="utf-8"),
         logging.StreamHandler(sys.stdout),
     ],
 )

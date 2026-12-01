@@ -53,7 +53,7 @@ logging.basicConfig(
     format=LOG_FORMAT,
     datefmt=LOG_DATE_FORMAT,
     handlers=[
-        logging.FileHandler(SIMULATOR_LOG),
+        logging.FileHandler(SIMULATOR_LOG, encoding="utf-8"),
         logging.StreamHandler(sys.stdout),
     ],
 )

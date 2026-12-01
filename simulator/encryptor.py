@@ -90,7 +90,14 @@ class AESEncryptor:
 
         file_abs = os.path.abspath(filepath)
 
-        if not file_abs.startswith(sandbox_abs):
+        # commonpath (not startswith) so a sibling such as
+        # "sandbox_test_evil/" can never pass the sandbox check.
+        try:
+            inside = os.path.commonpath([file_abs, sandbox_abs]) == sandbox_abs
+        except ValueError:  # different drives on Windows
+            inside = False
+
+        if not inside:
 
             logger.error(
                 f"REFUSED outside sandbox: {filepath}"

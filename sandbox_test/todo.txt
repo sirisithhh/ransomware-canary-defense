@@ -1,4 +1,0 @@
-TODO:
-1. Finish report
-2. Send emails
-3. Update docs

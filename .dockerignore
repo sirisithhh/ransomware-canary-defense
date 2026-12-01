@@ -1,0 +1,11 @@
+.git
+venv/
+.venv/
+__pycache__/
+*.pyc
+sandbox_test/
+canary_files/
+logs/
+config/secret.key
+tests/
+docs/

@@ -16,7 +16,7 @@ HOW TO RUN (after simulator has run):
   python recovery/recovery.py
   python recovery/recovery.py --verify-only   (no disk write)
 
-IMPORTANT: config/aes.key MUST exist. If deleted, recovery
+IMPORTANT: config/secret.key MUST exist. If deleted, recovery
 is impossible (just like real ransomware without ransom key).
 ========================================================
 """
@@ -44,7 +44,7 @@ logging.basicConfig(
     format=LOG_FORMAT,
     datefmt=LOG_DATE_FORMAT,
     handlers=[
-        logging.FileHandler(RECOVERY_LOG),
+        logging.FileHandler(RECOVERY_LOG, encoding="utf-8"),
         logging.StreamHandler(sys.stdout),
     ],
 )
